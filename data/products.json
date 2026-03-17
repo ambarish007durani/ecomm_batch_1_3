@@ -1,0 +1,410 @@
+[
+  {
+    "id": 1,
+    "name": "iPhone 14",
+    "price": 75000,
+    "image": "https://picsum.photos/300?1",
+    "description": "Apple iPhone 14 powerful A15 chip",
+    "url": "product-details.html?id=1"
+  },
+  {
+    "id": 2,
+    "name": "Samsung S23",
+    "price": 68000,
+    "image": "https://picsum.photos/300?2",
+    "description": "Samsung Galaxy S23 flagship phone",
+    "url": "product-details.html?id=2"
+  },
+  {
+    "id": 3,
+    "name": "OnePlus 11",
+    "price": 62000,
+    "image": "https://picsum.photos/300?3",
+    "description": "OnePlus 11 fast performance",
+    "url": "product-details.html?id=3"
+  },
+  {
+    "id": 4,
+    "name": "Realme GT",
+    "price": 35000,
+    "image": "https://picsum.photos/300?4",
+    "description": "Realme GT gaming phone",
+    "url": "product-details.html?id=4"
+  },
+  {
+    "id": 5,
+    "name": "Redmi Note 12",
+    "price": 18000,
+    "image": "https://picsum.photos/300?5",
+    "description": "Redmi Note 12 budget phone",
+    "url": "product-details.html?id=5"
+  },
+  {
+    "id": 6,
+    "name": "Vivo V27",
+    "price": 32000,
+    "image": "https://picsum.photos/300?6",
+    "description": "Vivo V27 stylish design",
+    "url": "product-details.html?id=6"
+  },
+  {
+    "id": 7,
+    "name": "Oppo Reno 10",
+    "price": 30000,
+    "image": "https://picsum.photos/300?7",
+    "description": "Oppo Reno camera phone",
+    "url": "product-details.html?id=7"
+  },
+  {
+    "id": 8,
+    "name": "iQOO Neo 7",
+    "price": 29000,
+    "image": "https://picsum.photos/300?8",
+    "description": "iQOO Neo gaming performance",
+    "url": "product-details.html?id=8"
+  },
+  {
+    "id": 9,
+    "name": "Moto Edge 40",
+    "price": 27000,
+    "image": "https://picsum.photos/300?9",
+    "description": "Motorola Edge clean UI",
+    "url": "product-details.html?id=9"
+  },
+  {
+    "id": 10,
+    "name": "Pixel 7",
+    "price": 59000,
+    "image": "https://picsum.photos/300?10",
+    "description": "Google Pixel best camera",
+    "url": "product-details.html?id=10"
+  },
+
+  {
+    "id": 11,
+    "name": "Dell Laptop",
+    "price": 55000,
+    "image": "https://picsum.photos/300?11",
+    "description": "Dell i5 laptop 8GB RAM",
+    "url": "product-details.html?id=11"
+  },
+  {
+    "id": 12,
+    "name": "HP Pavilion",
+    "price": 60000,
+    "image": "https://picsum.photos/300?12",
+    "description": "HP Pavilion slim laptop",
+    "url": "product-details.html?id=12"
+  },
+  {
+    "id": 13,
+    "name": "Lenovo IdeaPad",
+    "price": 48000,
+    "image": "https://picsum.photos/300?13",
+    "description": "Lenovo IdeaPad student laptop",
+    "url": "product-details.html?id=13"
+  },
+  {
+    "id": 14,
+    "name": "Asus Vivobook",
+    "price": 52000,
+    "image": "https://picsum.photos/300?14",
+    "description": "Asus Vivobook lightweight",
+    "url": "product-details.html?id=14"
+  },
+  {
+    "id": 15,
+    "name": "Acer Aspire",
+    "price": 45000,
+    "image": "https://picsum.photos/300?15",
+    "description": "Acer Aspire everyday laptop",
+    "url": "product-details.html?id=15"
+  },
+
+  {
+    "id": 16,
+    "name": "Boat Headphones",
+    "price": 2500,
+    "image": "https://picsum.photos/300?16",
+    "description": "Boat wireless headphones",
+    "url": "product-details.html?id=16"
+  },
+  {
+    "id": 17,
+    "name": "Sony Headset",
+    "price": 5500,
+    "image": "https://picsum.photos/300?17",
+    "description": "Sony bass headphones",
+    "url": "product-details.html?id=17"
+  },
+  {
+    "id": 18,
+    "name": "JBL Speaker",
+    "price": 4200,
+    "image": "https://picsum.photos/300?18",
+    "description": "JBL portable speaker",
+    "url": "product-details.html?id=18"
+  },
+  {
+    "id": 19,
+    "name": "Realme Buds",
+    "price": 2200,
+    "image": "https://picsum.photos/300?19",
+    "description": "Realme wireless buds",
+    "url": "product-details.html?id=19"
+  },
+  {
+    "id": 20,
+    "name": "Noise Earbuds",
+    "price": 1800,
+    "image": "https://picsum.photos/300?20",
+    "description": "Noise smart earbuds",
+    "url": "product-details.html?id=20"
+  },
+
+  {
+    "id": 21,
+    "name": "Apple Watch",
+    "price": 35000,
+    "image": "https://picsum.photos/300?21",
+    "description": "Apple smartwatch premium",
+    "url": "product-details.html?id=21"
+  },
+  {
+    "id": 22,
+    "name": "Samsung Watch",
+    "price": 28000,
+    "image": "https://picsum.photos/300?22",
+    "description": "Samsung Galaxy Watch",
+    "url": "product-details.html?id=22"
+  },
+  {
+    "id": 23,
+    "name": "Boat Smartwatch",
+    "price": 3200,
+    "image": "https://picsum.photos/300?23",
+    "description": "Boat fitness smartwatch",
+    "url": "product-details.html?id=23"
+  },
+  {
+    "id": 24,
+    "name": "Noise Watch",
+    "price": 2800,
+    "image": "https://picsum.photos/300?24",
+    "description": "Noise color smartwatch",
+    "url": "product-details.html?id=24"
+  },
+  {
+    "id": 25,
+    "name": "Firebolt Watch",
+    "price": 2500,
+    "image": "https://picsum.photos/300?25",
+    "description": "Firebolt budget smartwatch",
+    "url": "product-details.html?id=25"
+  },
+
+  {
+    "id": 26,
+    "name": "Canon Camera",
+    "price": 45000,
+    "image": "https://picsum.photos/300?26",
+    "description": "Canon DSLR camera",
+    "url": "product-details.html?id=26"
+  },
+  {
+    "id": 27,
+    "name": "Nikon Camera",
+    "price": 48000,
+    "image": "https://picsum.photos/300?27",
+    "description": "Nikon HD DSLR",
+    "url": "product-details.html?id=27"
+  },
+  {
+    "id": 28,
+    "name": "Sony Camera",
+    "price": 52000,
+    "image": "https://picsum.photos/300?28",
+    "description": "Sony mirrorless camera",
+    "url": "product-details.html?id=28"
+  },
+  {
+    "id": 29,
+    "name": "GoPro",
+    "price": 30000,
+    "image": "https://picsum.photos/300?29",
+    "description": "GoPro action camera",
+    "url": "product-details.html?id=29"
+  },
+  {
+    "id": 30,
+    "name": "DJI Drone",
+    "price": 70000,
+    "image": "https://picsum.photos/300?30",
+    "description": "DJI flying drone camera",
+    "url": "product-details.html?id=30"
+  },
+
+  {
+    "id": 31,
+    "name": "LG TV",
+    "price": 55000,
+    "image": "https://picsum.photos/300?31",
+    "description": "LG Smart LED TV",
+    "url": "product-details.html?id=31"
+  },
+  {
+    "id": 32,
+    "name": "Samsung TV",
+    "price": 60000,
+    "image": "https://picsum.photos/300?32",
+    "description": "Samsung UHD Smart TV",
+    "url": "product-details.html?id=32"
+  },
+  {
+    "id": 33,
+    "name": "Sony TV",
+    "price": 65000,
+    "image": "https://picsum.photos/300?33",
+    "description": "Sony Bravia TV",
+    "url": "product-details.html?id=33"
+  },
+  {
+    "id": 34,
+    "name": "Mi TV",
+    "price": 42000,
+    "image": "https://picsum.photos/300?34",
+    "description": "Mi Android Smart TV",
+    "url": "product-details.html?id=34"
+  },
+  {
+    "id": 35,
+    "name": "OnePlus TV",
+    "price": 50000,
+    "image": "https://picsum.photos/300?35",
+    "description": "OnePlus smart TV",
+    "url": "product-details.html?id=35"
+  },
+
+  {
+    "id": 36,
+    "name": "Logitech Mouse",
+    "price": 1200,
+    "image": "https://picsum.photos/300?36",
+    "description": "Wireless optical mouse",
+    "url": "product-details.html?id=36"
+  },
+  {
+    "id": 37,
+    "name": "HP Keyboard",
+    "price": 1500,
+    "image": "https://picsum.photos/300?37",
+    "description": "HP USB keyboard",
+    "url": "product-details.html?id=37"
+  },
+  {
+    "id": 38,
+    "name": "Dell Monitor",
+    "price": 12000,
+    "image": "https://picsum.photos/300?38",
+    "description": "Dell 24 inch monitor",
+    "url": "product-details.html?id=38"
+  },
+  {
+    "id": 39,
+    "name": "Asus Router",
+    "price": 3500,
+    "image": "https://picsum.photos/300?39",
+    "description": "High speed WiFi router",
+    "url": "product-details.html?id=39"
+  },
+  {
+    "id": 40,
+    "name": "WD Hard Disk",
+    "price": 5200,
+    "image": "https://picsum.photos/300?40",
+    "description": "1TB external HDD",
+    "url": "product-details.html?id=40"
+  },
+
+  {
+    "id": 41,
+    "name": "Sandisk Pendrive",
+    "price": 800,
+    "image": "https://picsum.photos/300?41",
+    "description": "64GB USB pendrive",
+    "url": "product-details.html?id=41"
+  },
+  {
+    "id": 42,
+    "name": "Power Bank",
+    "price": 1500,
+    "image": "https://picsum.photos/300?42",
+    "description": "10000mAh fast charge",
+    "url": "product-details.html?id=42"
+  },
+  {
+    "id": 43,
+    "name": "Mi Charger",
+    "price": 600,
+    "image": "https://picsum.photos/300?43",
+    "description": "Fast mobile charger",
+    "url": "product-details.html?id=43"
+  },
+  {
+    "id": 44,
+    "name": "USB Cable",
+    "price": 300,
+    "image": "https://picsum.photos/300?44",
+    "description": "Type-C data cable",
+    "url": "product-details.html?id=44"
+  },
+  {
+    "id": 45,
+    "name": "Laptop Bag",
+    "price": 1200,
+    "image": "https://picsum.photos/300?45",
+    "description": "Waterproof laptop bag",
+    "url": "product-details.html?id=45"
+  },
+
+  {
+    "id": 46,
+    "name": "Gaming Chair",
+    "price": 8500,
+    "image": "https://picsum.photos/300?46",
+    "description": "Comfort gaming chair",
+    "url": "product-details.html?id=46"
+  },
+  {
+    "id": 47,
+    "name": "Study Table",
+    "price": 6500,
+    "image": "https://picsum.photos/300?47",
+    "description": "Wooden study table",
+    "url": "product-details.html?id=47"
+  },
+  {
+    "id": 48,
+    "name": "LED Lamp",
+    "price": 900,
+    "image": "https://picsum.photos/300?48",
+    "description": "Desk LED lamp",
+    "url": "product-details.html?id=48"
+  },
+  {
+    "id": 49,
+    "name": "Notebook Pack",
+    "price": 400,
+    "image": "https://picsum.photos/300?49",
+    "description": "Student notebook set",
+    "url": "product-details.html?id=49"
+  },
+  {
+    "id": 50,
+    "name": "School Backpack",
+    "price": 1800,
+    "image": "https://picsum.photos/300?50",
+    "description": "Large school backpack",
+    "url": "product-details.html?id=50"
+  }
+]
